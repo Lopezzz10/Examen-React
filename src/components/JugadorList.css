@@ -1,0 +1,16 @@
+.jugador-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  padding-top: 8px;
+}
+
+.jugador-list__mensaje {
+  text-align: center;
+  padding: 40px 0;
+  color: #555;
+}
+
+.jugador-list__mensaje--error {
+  color: #b00020;
+}

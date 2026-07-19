@@ -1,21 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --bg: #0f1115;
+  --surface: #171b22;
+  --surface-2: #1f2530;
+  --border: #2a3140;
+  --text: #eef1f6;
+  --text-muted: #8a93a3;
+  --accent: #f2b134;
+  --accent-soft: #f2b13422;
+  --accent-2: #35d0ba;
+  --danger: #ef5b5b;
+  --danger-soft: #ef5b5b1a;
+
+  --font-display: "Bebas Neue", "Arial Narrow", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+
+  --radius-s: 8px;
+  --radius-m: 14px;
+  --radius-l: 20px;
+
+  --shadow-card: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
+}
+
 * {
   box-sizing: border-box;
 }
 
+html,
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #f5f5f5;
-  color: #222;
+  padding: 0;
 }
 
-.app-main {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 0 16px 40px;
+body {
+  background:
+    radial-gradient(circle at 15% 0%, #1a2130 0%, transparent 45%),
+    radial-gradient(circle at 85% 20%, #17232022 0%, transparent 40%),
+    var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
 }
 
 img {
   max-width: 100%;
   display: block;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+}
+
+::selection {
+  background: var(--accent);
+  color: #14161a;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

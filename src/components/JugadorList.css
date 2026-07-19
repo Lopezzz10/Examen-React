@@ -1,16 +1,36 @@
 .jugador-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 22px;
   padding-top: 8px;
 }
 
 .jugador-list__mensaje {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
   text-align: center;
-  padding: 40px 0;
-  color: #555;
+  padding: 70px 20px;
+  margin-top: 8px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-l);
+  color: var(--text-muted);
+  background: var(--surface);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
 }
 
 .jugador-list__mensaje--error {
-  color: #b00020;
+  color: var(--danger);
+  border-color: color-mix(in srgb, var(--danger) 45%, var(--border));
+  background: var(--danger-soft);
+}
+
+@media (max-width: 480px) {
+  .jugador-list {
+    grid-template-columns: 1fr;
+  }
 }

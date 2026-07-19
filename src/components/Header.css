@@ -1,12 +1,22 @@
 .header {
-  padding: 24px 0;
+  padding: 56px 0 36px;
+  max-width: 640px;
 }
 
 .header h1 {
-  margin: 0 0 8px;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--text);
 }
 
 .header p {
-  margin: 0;
-  color: #555;
+  margin-top: 14px;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 36px 0 24px;
+  }
 }
